@@ -1,0 +1,6 @@
+ctr+play
+
+somos ma escola de programação e robotica.
+    acreditamos que, em um mundo movido pela tecnologia,
+é importante que os jovems compreendam essas inovações
+e mais que isso, contribuam com a  produção dessas tecnologias
